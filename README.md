@@ -1,8 +1,8 @@
 # Evaluation-Dependent Model Rankings in Apparent Personality Prediction
 
 Research code and aggregate results accompanying the manuscript by **Honglei Li,
-Hashamm Khalid, Jialou Wang and Muhammad Talha**.
-Correspondence: **Jialou Wang — jialou.wang@northumbria.ac.uk**.
+Hashaam Khalid, Jialou Wang and Muhammad Talha**.
+Correspondence: **Jialou Wang — jialou2.wang@northumbria.ac.uk**.
 
 This repository contains the completed study's research scripts, frozen protocols,
 label-free split assignments, aggregate results and a portable prediction evaluator.
